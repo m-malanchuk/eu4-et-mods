@@ -1,0 +1,11 @@
+
+malanchuk_bulk_naval_battery_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1 has_building = coastal_defence }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = naval_battery }
+    
+	has_port = yes
+
+}

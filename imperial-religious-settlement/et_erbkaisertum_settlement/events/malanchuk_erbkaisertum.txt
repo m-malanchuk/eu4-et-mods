@@ -1,0 +1,39 @@
+namespace = malanchuk_erbkaisertum
+
+country_event = {
+    id = malanchuk_erbkaisertum.1
+    title = malanchuk_erbkaisertum.1.t
+    desc = malanchuk_erbkaisertum.1.d
+    picture = REFORM_eventPicture
+    is_triggered_only = yes
+
+    trigger = {
+        ai = no
+        is_emperor = yes
+        hre_religion_locked = no
+        OR = { religion = catholic religion = protestant religion = reformed }
+    }
+
+    option = {
+        name = malanchuk_erbkaisertum.1.a
+        trigger = { is_emperor = yes hre_religion_locked = no }
+        if = {
+            limit = { religion = catholic }
+            set_hre_religion = catholic
+        }
+        else_if = {
+            limit = { religion = protestant }
+            set_hre_religion = protestant
+        }
+        else_if = {
+            limit = { religion = reformed }
+            set_hre_religion = reformed
+        }
+        set_hre_religion_treaty = no
+        set_hre_religion_locked = yes
+        set_global_flag = malanchuk_erbkaisertum_confessional_settlement
+    }
+    option = {
+        name = malanchuk_erbkaisertum.1.b
+    }
+}

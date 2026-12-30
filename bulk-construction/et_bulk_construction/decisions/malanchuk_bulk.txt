@@ -1,0 +1,10 @@
+
+country_decisions = {
+    malanchuk_bulk_open = {
+        major = yes
+        potential = { ai = no }
+        allow = { always = yes }
+        effect = { country_event = { id = malanchuk_bulk.900 } }
+        ai_will_do = { factor = 0 }
+    }
+}

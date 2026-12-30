@@ -1,0 +1,11 @@
+
+malanchuk_bulk_naval_arsenal_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1 has_building = drydock has_building = dock }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = naval_arsenal }
+    
+	has_port = yes
+
+}

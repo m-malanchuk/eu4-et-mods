@@ -1,0 +1,50 @@
+country_decisions = {
+    malanchuk_form_burgundy = {
+        major = yes
+        potential = {
+            ai = no
+            normal_or_historical_nations = yes
+            NOT = { tag = BUR }
+            OR = {
+                owns = 191
+                owns = 192
+                owns = 193
+                owns = 1877
+                owns = 4392
+                owns = 4764
+            }
+        }
+        provinces_to_highlight = {
+            OR = {
+                area = bourgogne_area
+                area = west_burgundy_area
+            }
+            OR = {
+                NOT = { owned_by = ROOT }
+                NOT = { is_core = ROOT }
+            }
+        }
+        allow = {
+            NOT = { exists = BUR }
+            is_subject = no
+            is_at_war = no
+            is_nomad = no
+            owns_core_province = 192
+            num_of_owned_provinces_with = {
+                value = 3
+                OR = {
+                    area = bourgogne_area
+                    area = west_burgundy_area
+                }
+                is_core = ROOT
+            }
+        }
+        effect = {
+            change_tag = BUR
+            on_change_tag_effect = yes
+            restore_country_name = yes
+            swap_non_generic_missions = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

@@ -1,0 +1,42 @@
+country_decisions = {
+    malanchuk_form_provence = {
+        major = yes
+        potential = {
+            ai = no
+            normal_or_historical_nations = yes
+            NOT = { tag = PRO }
+            OR = {
+                owns = 201
+                owns = 202
+                owns = 2991
+                owns = 4696
+            }
+        }
+        provinces_to_highlight = {
+            area = provence_area
+            OR = {
+                NOT = { owned_by = ROOT }
+                NOT = { is_core = ROOT }
+            }
+        }
+        allow = {
+            NOT = { exists = PRO }
+            is_subject = no
+            is_at_war = no
+            is_nomad = no
+            owns_core_province = 201
+            num_of_owned_provinces_with = {
+                value = 3
+                area = provence_area
+                is_core = ROOT
+            }
+        }
+        effect = {
+            change_tag = PRO
+            on_change_tag_effect = yes
+            restore_country_name = yes
+            swap_non_generic_missions = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

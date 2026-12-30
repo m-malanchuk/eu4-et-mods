@@ -1,0 +1,25 @@
+# Malanchuk’s Extended Timeline Mods
+
+Seven independent submods for Europa Universalis IV 1.37.5 and Extended Timeline.
+
+| Mod | Workshop description | Install package |
+| --- | --- | --- |
+| Bulk Construction | [Details](bulk-construction/WORKSHOP.md) | [ZIP](bulk-construction/bulk-construction.zip) |
+| Colonial Land Requisition | [Details](colonial-land-requisition/WORKSHOP.md) | [ZIP](colonial-land-requisition/colonial-land-requisition.zip) |
+| Culture & Ideas | [Details](culture-and-ideas/WORKSHOP.md) | [ZIP](culture-and-ideas/culture-and-ideas.zip) |
+| Imperial Religious Settlement | [Details](imperial-religious-settlement/WORKSHOP.md) | [ZIP](imperial-religious-settlement/imperial-religious-settlement.zip) |
+| Monument Access | [Details](monument-access/WORKSHOP.md) | [ZIP](monument-access/monument-access.zip) |
+| Free Nation Formation | [Details](free-nation-formation/WORKSHOP.md) | [ZIP](free-nation-formation/free-nation-formation.zip) |
+| Stellaris UI Font | [Details](stellaris-ui-font/WORKSHOP.md) | [ZIP](stellaris-ui-font/stellaris-ui-font.zip) |
+| Colonial Land Requisition + Stellaris UI Font (optional patch) | [Details](colonial-font-compatibility/WORKSHOP.md) | [ZIP](colonial-font-compatibility/colonial-font-compatibility.zip) |
+
+## Install
+
+1. Unzip the chosen package directly into your EU4 user mod directory. Keep the mod folder and its matching `.mod` file together.
+2. Enable Extended Timeline and the desired submods in the same Paradox Launcher playset. Monument Access also requires Great Monuments Expanded.
+3. If you use both Colonial Land Requisition and Stellaris UI Font, enable the optional patch after both to keep the colonial buttons and font in the province window.
+4. Start EU4 through that playset.
+
+## Steam Workshop
+
+Upload each mod separately through the Paradox Launcher. Use the description in its `WORKSHOP.md` and add Extended Timeline as a required item. For Monument Access, also add Great Monuments Expanded. The optional patch requires both parent mods. Confirm redistribution rights for the original Stellaris UI Font files before publishing the font adaptation.

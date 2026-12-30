@@ -1,0 +1,59 @@
+country_decisions = {
+    malanchuk_form_netherlands = {
+        major = yes
+        potential = {
+            ai = no
+            normal_or_historical_nations = yes
+            NOT = { tag = NED }
+            NOT = { exists = NED }
+            OR = {
+                owns = 95
+                owns = 97
+                owns = 98
+                owns = 99
+                owns = 4383
+            }
+        }
+        provinces_to_highlight = {
+            OR = {
+                province_id = 95
+                province_id = 97
+                province_id = 98
+                province_id = 99
+                province_id = 4383
+            }
+            OR = {
+                NOT = { owned_by = ROOT }
+                NOT = { is_core = ROOT }
+            }
+        }
+        allow = {
+            NOT = { exists = NED }
+            if = {
+                limit = { NOT = { has_country_flag = ned_ignore_tech_requirement_netherlands } }
+                adm_tech = 55
+            }
+            is_free_or_tributary_trigger = yes
+            is_nomad = no
+            is_at_war = no
+            owns_core_province = 95
+            owns_core_province = 97
+            owns_core_province = 98
+            owns_core_province = 99
+            owns_core_province = 4383
+            97 = { is_state = yes }
+            num_of_owned_provinces_with = {
+                value = 10
+                region = low_countries_region
+                is_core = ROOT
+            }
+        }
+        effect = {
+            change_tag = NED
+            on_change_tag_effect = yes
+            restore_country_name = yes
+            swap_non_generic_missions = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

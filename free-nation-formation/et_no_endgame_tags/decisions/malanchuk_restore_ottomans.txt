@@ -1,0 +1,42 @@
+country_decisions = {
+    malanchuk_restore_ottomans = {
+        major = yes
+        potential = {
+            ai = no
+            normal_or_historical_nations = yes
+            NOT = { tag = TUR }
+            OR = {
+                owns = 151
+                owns = 316
+                owns = 323
+                owns = 326
+                owns = 329
+                owns = 331
+                owns = 2301
+                owns = 4312
+            }
+        }
+        allow = {
+            NOT = { exists = TUR }
+            is_at_war = no
+            is_subject = no
+            is_nomad = no
+            religion_group = muslim
+            owns_core_province = 151
+            owns_core_province = 316
+            owns_core_province = 323
+            owns_core_province = 326
+            owns_core_province = 329
+            owns_core_province = 331
+            owns_core_province = 2301
+            owns_core_province = 4312
+        }
+        effect = {
+            change_tag = TUR
+            on_change_tag_effect = yes
+            restore_country_name = yes
+            swap_non_generic_missions = yes
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

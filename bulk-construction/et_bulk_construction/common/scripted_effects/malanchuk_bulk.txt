@@ -1,0 +1,824 @@
+
+malanchuk_bulk_fort_et_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 150
+            }
+        }
+        province_event = { id = malanchuk_bulk.11 }
+    }
+}
+
+
+malanchuk_bulk_glorious_monument_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 50
+            }
+        }
+        province_event = { id = malanchuk_bulk.21 }
+    }
+}
+
+
+malanchuk_bulk_road_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 80
+            }
+        }
+        province_event = { id = malanchuk_bulk.31 }
+    }
+}
+
+
+malanchuk_bulk_fort_15th_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 200
+            }
+        }
+        province_event = { id = malanchuk_bulk.41 }
+    }
+}
+
+
+malanchuk_bulk_storehouse_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 80
+            }
+        }
+        province_event = { id = malanchuk_bulk.51 }
+    }
+}
+
+
+malanchuk_bulk_temple_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 80
+            }
+        }
+        province_event = { id = malanchuk_bulk.61 }
+    }
+}
+
+
+malanchuk_bulk_windmill_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.71 }
+    }
+}
+
+
+malanchuk_bulk_marketplace_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.81 }
+    }
+}
+
+
+malanchuk_bulk_armory_order = {
+    every_owned_province = {
+        limit = {
+            base_manpower = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.91 }
+    }
+}
+
+
+malanchuk_bulk_workshop_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 150
+            }
+        }
+        province_event = { id = malanchuk_bulk.101 }
+    }
+}
+
+
+malanchuk_bulk_dock_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.111 }
+    }
+}
+
+
+malanchuk_bulk_constable_order = {
+    every_owned_province = {
+        limit = {
+            base_tax = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.121 }
+    }
+}
+
+
+malanchuk_bulk_cathedral_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 150
+            }
+        }
+        province_event = { id = malanchuk_bulk.131 }
+    }
+}
+
+
+malanchuk_bulk_trade_post_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 150
+            }
+        }
+        province_event = { id = malanchuk_bulk.141 }
+    }
+}
+
+
+malanchuk_bulk_coastal_defence_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.151 }
+    }
+}
+
+
+malanchuk_bulk_barracks_order = {
+    every_owned_province = {
+        limit = {
+            base_manpower = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 150
+            }
+        }
+        province_event = { id = malanchuk_bulk.161 }
+    }
+}
+
+
+malanchuk_bulk_farm_estate_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.171 }
+    }
+}
+
+
+malanchuk_bulk_ramparts_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.181 }
+    }
+}
+
+
+malanchuk_bulk_shipyard_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.191 }
+    }
+}
+
+
+malanchuk_bulk_impressment_offices_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.201 }
+    }
+}
+
+
+malanchuk_bulk_courthouse_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.211 }
+    }
+}
+
+
+malanchuk_bulk_drydock_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 300
+            }
+        }
+        province_event = { id = malanchuk_bulk.221 }
+    }
+}
+
+
+malanchuk_bulk_regimental_camp_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 200
+            }
+        }
+        province_event = { id = malanchuk_bulk.231 }
+    }
+}
+
+
+malanchuk_bulk_trade_depot_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 300
+            }
+        }
+        province_event = { id = malanchuk_bulk.241 }
+    }
+}
+
+
+malanchuk_bulk_textile_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.251 }
+    }
+}
+
+
+malanchuk_bulk_weapons_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.261 }
+    }
+}
+
+
+malanchuk_bulk_wharf_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.271 }
+    }
+}
+
+
+malanchuk_bulk_naval_battery_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 200
+            }
+        }
+        province_event = { id = malanchuk_bulk.281 }
+    }
+}
+
+
+malanchuk_bulk_state_house_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.291 }
+    }
+}
+
+
+malanchuk_bulk_fort_16th_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 400
+            }
+        }
+        province_event = { id = malanchuk_bulk.301 }
+    }
+}
+
+
+malanchuk_bulk_plantations_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.311 }
+    }
+}
+
+
+malanchuk_bulk_tradecompany_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.321 }
+    }
+}
+
+
+malanchuk_bulk_soldier_households_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.331 }
+    }
+}
+
+
+malanchuk_bulk_mills_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.341 }
+    }
+}
+
+
+malanchuk_bulk_training_fields_order = {
+    every_owned_province = {
+        limit = {
+            base_manpower = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 300
+            }
+        }
+        province_event = { id = malanchuk_bulk.351 }
+    }
+}
+
+
+malanchuk_bulk_university_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 300
+            }
+        }
+        province_event = { id = malanchuk_bulk.361 }
+    }
+}
+
+
+malanchuk_bulk_conscription_center_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 400
+            }
+        }
+        province_event = { id = malanchuk_bulk.371 }
+    }
+}
+
+
+malanchuk_bulk_fort_17th_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 600
+            }
+        }
+        province_event = { id = malanchuk_bulk.381 }
+    }
+}
+
+
+malanchuk_bulk_grand_shipyard_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 300
+            }
+        }
+        province_event = { id = malanchuk_bulk.391 }
+    }
+}
+
+
+malanchuk_bulk_tax_assessor_order = {
+    every_owned_province = {
+        limit = {
+            base_tax = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 300
+            }
+        }
+        province_event = { id = malanchuk_bulk.401 }
+    }
+}
+
+
+malanchuk_bulk_furnace_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.411 }
+    }
+}
+
+
+malanchuk_bulk_town_hall_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 200
+            }
+        }
+        province_event = { id = malanchuk_bulk.421 }
+    }
+}
+
+
+malanchuk_bulk_treasury_office_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 400
+            }
+        }
+        province_event = { id = malanchuk_bulk.431 }
+    }
+}
+
+
+malanchuk_bulk_counting_house_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 400
+            }
+        }
+        province_event = { id = malanchuk_bulk.441 }
+    }
+}
+
+
+malanchuk_bulk_fort_18th_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 800
+            }
+        }
+        province_event = { id = malanchuk_bulk.451 }
+    }
+}
+
+
+malanchuk_bulk_naval_arsenal_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.461 }
+    }
+}
+
+
+malanchuk_bulk_highway_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 120
+            }
+        }
+        province_event = { id = malanchuk_bulk.471 }
+    }
+}
+
+
+malanchuk_bulk_factory_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 800
+            }
+        }
+        province_event = { id = malanchuk_bulk.481 }
+    }
+}
+
+
+malanchuk_bulk_railroad_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 100
+            }
+        }
+        province_event = { id = malanchuk_bulk.491 }
+    }
+}
+
+
+malanchuk_bulk_naval_base_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.501 }
+    }
+}
+
+
+malanchuk_bulk_stock_exchange_order = {
+    every_owned_province = {
+        limit = {
+            development = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 500
+            }
+        }
+        province_event = { id = malanchuk_bulk.511 }
+    }
+}
+
+
+malanchuk_bulk_coal_plant_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 1200
+            }
+        }
+        province_event = { id = malanchuk_bulk.521 }
+    }
+}
+
+
+malanchuk_bulk_nuclear_plant_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 2400
+            }
+        }
+        province_event = { id = malanchuk_bulk.531 }
+    }
+}
+
+
+malanchuk_bulk_mass_transit_system_order = {
+    every_owned_province = {
+        limit = {
+            base_tax = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 200
+            }
+        }
+        province_event = { id = malanchuk_bulk.541 }
+    }
+}
+
+
+malanchuk_bulk_fusion_reactor_order = {
+    every_owned_province = {
+        limit = {
+            base_production = $MINIMUM$
+            controlled_by = ROOT
+            owner = {
+                check_variable = { which = malanchuk_bulk_remaining value = 1 }
+                treasury = 3200
+            }
+        }
+        province_event = { id = malanchuk_bulk.551 }
+    }
+}

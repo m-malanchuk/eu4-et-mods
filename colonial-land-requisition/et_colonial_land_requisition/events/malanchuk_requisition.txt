@@ -1,0 +1,40 @@
+namespace = malanchuk_requisition
+province_event = {
+    id = malanchuk_requisition.1
+    title = malanchuk_requisition_hidden_title
+    desc = malanchuk_requisition_hidden_desc
+    hidden = yes
+    is_triggered_only = yes
+    picture = ECONOMY_eventPicture
+    trigger = {
+        has_province_flag = malanchuk_requisitioned
+        owner = { is_colonial_nation = yes }
+    }
+    immediate = { malanchuk_requisition_transfer = yes }
+    option = {
+        name = malanchuk_requisition_hidden_option
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = malanchuk_requisition.2
+    title = malanchuk_requisition_hidden_title
+    desc = malanchuk_requisition_hidden_desc
+    picture = ECONOMY_eventPicture
+    hidden = yes
+    is_triggered_only = yes
+    immediate = {
+        if = {
+            limit = { FROM = { ai = no } }
+            every_owned_province = {
+                limit = { has_province_flag = malanchuk_requisitioned }
+                malanchuk_requisition_transfer = yes
+            }
+        }
+    }
+    option = {
+        name = malanchuk_requisition_hidden_option
+        ai_chance = { factor = 1 }
+    }
+}

@@ -1,0 +1,57 @@
+custom_button = {
+    name = malanchuk_requisition_province
+    potential = {
+        FROM = { ai = no }
+        owner = { is_colonial_nation = yes is_subject_of = FROM }
+    }
+    trigger = { owner = { is_colonial_nation = yes is_subject_of = FROM } }
+    effect = {
+        set_province_flag = malanchuk_requisitioned
+        clr_province_flag = malanchuk_requisitioned_core
+        if = {
+            limit = { owner = { ROOT = { is_core = PREV } } }
+            set_province_flag = malanchuk_requisitioned_core
+        }
+        malanchuk_requisition_transfer = yes
+    }
+    tooltip = malanchuk_requisition_province_tt
+}
+
+custom_button = {
+    name = malanchuk_return_province_to_colonial_nation
+    potential = {
+        FROM = { ai = no }
+        owned_by = FROM
+        FROM = {
+            any_subject_country = {
+                is_colonial_nation = yes
+                capital_scope = { colonial_region = ROOT }
+            }
+        }
+    }
+    trigger = {
+        owned_by = FROM
+        FROM = {
+            any_subject_country = {
+                is_colonial_nation = yes
+                capital_scope = { colonial_region = ROOT }
+            }
+        }
+    }
+    effect = {
+        FROM = {
+            random_subject_country = {
+                limit = {
+                    is_colonial_nation = yes
+                    capital_scope = { colonial_region = ROOT }
+                }
+                ROOT = {
+                    clr_province_flag = malanchuk_requisitioned
+                    clr_province_flag = malanchuk_requisitioned_core
+                    cede_province = PREV
+                }
+            }
+        }
+    }
+    tooltip = malanchuk_return_province_to_colonial_nation_tt
+}

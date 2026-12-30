@@ -1,0 +1,9 @@
+
+malanchuk_bulk_fusion_reactor_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1 has_building = nuclear_plant has_building = coal_plant }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = fusion_reactor }
+    
+}

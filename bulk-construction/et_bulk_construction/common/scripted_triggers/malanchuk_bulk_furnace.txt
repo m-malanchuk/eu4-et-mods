@@ -1,0 +1,12 @@
+
+malanchuk_bulk_furnace_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1  }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = farm_estate has_building = furnace has_building = impressment_offices has_building = mills has_building = plantations has_building = ramparts has_building = soldier_households has_building = state_house has_building = textile has_building = tradecompany has_building = weapons has_building = wharf }
+    
+	has_dlc = "Rule Britannia"
+
+    OR = { trade_goods = coal trade_goods = oil trade_goods = uranium trade_goods = aluminum trade_goods = electronics trade_goods = cars }
+}

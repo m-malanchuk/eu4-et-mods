@@ -1,0 +1,7 @@
+﻿l_english:
+ malanchuk_requisition_province:0 "Requisition"
+ malanchuk_requisition_province_tt:0 "Take this province from your colonial nation. If it has a core here, you gain one."
+ malanchuk_return_province_to_colonial_nation_tt:0 "Cede this province to your colonial nation in the same colonial region."
+ malanchuk_requisition_hidden_title:0 "Colonial land transfer"
+ malanchuk_requisition_hidden_desc:0 "Keep requisitioned land under the overlord's control."
+ malanchuk_requisition_hidden_option:0 "Continue"

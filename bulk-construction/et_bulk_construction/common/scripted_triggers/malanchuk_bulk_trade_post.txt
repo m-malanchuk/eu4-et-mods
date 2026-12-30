@@ -1,0 +1,9 @@
+
+malanchuk_bulk_trade_post_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1 has_building = marketplace }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = stock_exchange has_building = trade_depot has_building = trade_post has_building = treasury_office }
+    
+}

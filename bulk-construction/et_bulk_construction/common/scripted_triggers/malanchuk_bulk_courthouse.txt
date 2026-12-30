@@ -1,0 +1,9 @@
+
+malanchuk_bulk_courthouse_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1  }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = courthouse has_building = town_hall }
+    
+}

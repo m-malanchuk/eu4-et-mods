@@ -1,0 +1,16 @@
+malanchuk_requisition_transfer = {
+    if = {
+        limit = { is_capital = yes }
+        owner = {
+            random_owned_province = {
+                limit = { is_capital = no }
+                owner = { set_capital = PREV }
+            }
+        }
+    }
+    if = {
+        limit = { has_province_flag = malanchuk_requisitioned_core }
+        add_core = FROM
+    }
+    cede_province = FROM
+}

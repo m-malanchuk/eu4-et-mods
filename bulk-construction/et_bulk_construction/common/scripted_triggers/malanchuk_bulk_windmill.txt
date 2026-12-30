@@ -1,0 +1,9 @@
+
+malanchuk_bulk_windmill_eligible = {
+    is_city = yes
+    controlled_by = ROOT
+    OR = { num_free_building_slots = 1 has_building = storehouse }
+    NOT = { has_any_ongoing_construction = yes }
+    NOR = { has_building = counting_house has_building = factory has_building = windmill has_building = workshop }
+    NOT = { trade_goods = gold }
+}
